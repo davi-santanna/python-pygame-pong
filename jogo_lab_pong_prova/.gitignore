@@ -1,0 +1,14 @@
+# C compilado
+*.exe
+*.obj
+*.ilk
+*.pdb
+*.obj
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editores
+.idea/
+.vscode/
